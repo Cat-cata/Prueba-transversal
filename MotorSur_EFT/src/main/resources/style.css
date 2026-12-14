@@ -1,0 +1,6 @@
+.raiz { -fx-background-color: #F4F7FA; }
+.titulo { -fx-font-size: 22px; -fx-font-weight: bold; }
+.table-row-cell.estado-recibido { -fx-background-color: #E8F1FB; }
+.table-row-cell.estado-en-reparacion { -fx-background-color: #FFF4D6; }
+.table-row-cell.estado-listo { -fx-background-color: #DFF5E3; }
+.table-row-cell.estado-entregado { -fx-background-color: #E6E6E6; }
